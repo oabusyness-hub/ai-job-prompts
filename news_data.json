@@ -189,21 +189,12 @@
     "source": "web"
   },
   {
-    "title": "【衝撃】就活生がChatGPTを使うのでエントリーシートの価値が落ちている - ダイヤモンド・オンライン",
-    "category": "research",
-    "categoryName": "企業研究",
-    "date": "2026/01/12",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HbE5Sb0RMdXl1Wk51UlZlRldwMk5jeWlyLVhkR3N3RnlqUHBDUjl5Y2FvUzhnMnN5WWhLNzdLZFV2YmU3S25yMkw5SXM?oc=5",
-    "rank": 3,
-    "source": "web"
-  },
-  {
     "title": "【Z世代トレンドラボ byGMO】Z世代の約7割が「AI就活」 大学生はAIが“頼れる相棒”に、その裏で「罪悪感」も - GMOインターネット株式会社",
     "category": "research",
     "categoryName": "企業研究",
     "date": "2026/08/25",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4a0dDN1lPdmxlRi1UdHZMNnlEbW1YLVJpV21xZk1yUEhFS0RlVE5EV0xDeFMtcmhzWTRVbXA2dWRTWE9xOFYyazFkeUhoOG8?oc=5",
-    "rank": 4,
+    "rank": 3,
     "source": "web"
   },
   {
@@ -212,6 +203,15 @@
     "categoryName": "企業研究",
     "date": "2026/08/28",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51QkxDZ3VSTEJKOW05SjRWNndoT1BEZ25sdFhZLTBqZlVZUXlQbkdxQ1pnUmNTT1g5UjRCRG5sUnpldk1ycklzNlhrOEkxTzRzQnFxUEVLMTRkZ2J3ckpTQmZSaERQU2xIVXc?oc=5",
+    "rank": 4,
+    "source": "web"
+  },
+  {
+    "title": "【衝撃】就活生がChatGPTを使うのでエントリーシートの価値が落ちている - ダイヤモンド・オンライン",
+    "category": "research",
+    "categoryName": "企業研究",
+    "date": "2026/01/12",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HbE5Sb0RMdXl1Wk51UlZlRldwMk5jeWlyLVhkR3N3RnlqUHBDUjl5Y2FvUzhnMnN5WWhLNzdLZFV2YmU3S25yMkw5SXM?oc=5",
     "rank": 5,
     "source": "web"
   },
@@ -225,20 +225,20 @@
     "source": "web"
   },
   {
-    "title": "大学生が見た「ChatGPTに丸投げ」就活の末路。コピペES、セリフ丸暗記で「思考停止」…AI就活の落とし穴 - Business Insider Japan",
-    "category": "self_analysis",
-    "categoryName": "自己分析",
-    "date": "2026/01/02",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eek9DS1lIUDhtTEt5RU9ISFFMR1pDSmJpWTJJMjZsWjJkbHpybXAwb0w4U2MtWmJnR1M0UmhuOUNNQ1Z1Q2VBOFR4WXJwaDJfdEZlN3BBTGpJeWxOUUFCQlpiRFVwMHdsMUpOY0V6NGRTOTZIWWc?oc=5",
-    "rank": 1,
-    "source": "web"
-  },
-  {
     "title": "ChatGPTの回答を「自分の考え」だと錯覚してしまった就活生の末路 - ダイヤモンド・オンライン",
     "category": "self_analysis",
     "categoryName": "自己分析",
     "date": "2026/01/10",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMk9WOU9lZkxxcUpfd2xFVVFyZGZ4cmJMREJtenMyUFlHdlVzNGtYUlQxcENWdzRLNGRTMEtxWk00RzJuV2o5LTBfX2g?oc=5",
+    "rank": 1,
+    "source": "web"
+  },
+  {
+    "title": "大学生が見た「ChatGPTに丸投げ」就活の末路。コピペES、セリフ丸暗記で「思考停止」…AI就活の落とし穴 - Business Insider Japan",
+    "category": "self_analysis",
+    "categoryName": "自己分析",
+    "date": "2026/01/02",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eek9DS1lIUDhtTEt5RU9ISFFMR1pDSmJpWTJJMjZsWjJkbHpybXAwb0w4U2MtWmJnR1M0UmhuOUNNQ1Z1Q2VBOFR4WXJwaDJfdEZlN3BBTGpJeWxOUUFCQlpiRFVwMHdsMUpOY0V6NGRTOTZIWWc?oc=5",
     "rank": 2,
     "source": "web"
   },
@@ -306,22 +306,40 @@
     "source": "web"
   },
   {
+    "title": "【就活にAIを使ってみると…】企業研究をAIに任せたら、完成度の高い回答が数十秒で返ってくる。でも…… - 窓の杜",
+    "category": "prompt",
+    "categoryName": "有用AIプロンプト",
+    "date": "2026/07/31",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJR2E1Z25TOXJfMVEweDd1UnU3MzRfSVdIYWRDZm1FVERVc3NTdHM1NUpQQUZ3S3dzenNwMlppb1RTekRGTHhqYjF3MUp5ZWRDUnJKNlBnSEI5SXpZMmp1SllTalRoTF9VY19pSUZmdGRXc3c5SzBjdUV1eFdHQQ?oc=5",
+    "rank": 4,
+    "source": "web"
+  },
+  {
     "title": "韓国の求人広告で「コンピューター活用能力」退潮、「Claude」急浮上… AIツール明記が1年で170%急増 - BigGo ファイナンス",
     "category": "prompt",
     "categoryName": "有用AIプロンプト",
     "date": "2026/10/11",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fSk0wRXhlMlZEbDhuTFJjR3ZxcnpyTlIxZ2VSU0lCYjROTXNIZm1RM05RRVBvcjBpd0prZkhPU0duVjI1RkFwRHAtdnlOc1FiY0Q0cHFsUFR4SFIwQlZQdktEM1FKRlVMYnZMNE56Zm4wemFh?oc=5",
-    "rank": 4,
+    "rank": 5,
     "source": "web"
   },
   {
-    "title": "就活の“新基準”をAIで創る。SHIFT AI × 日本能率協会が「AI時代の会社選び」ワークショップを共催 - PR TIMES",
-    "category": "prompt",
-    "categoryName": "有用AIプロンプト",
-    "date": "2026/04/22",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGM1NuVjUyMzUzOGJETndrb3FqeHJlYjdHUHUzMHotSTkyeHJhUnQ1aG15bVVtQkdFWUwxZnlEX2dOakhjc25FMnNMWm9XdVIyTE9JTFByY25ickpTMXBiWWFQMzZuaG9fSGc?oc=5",
-    "rank": 5,
-    "source": "web"
+    "title": "コロンビア大学合格のポイント #海外大学留学 #大学受験 #コロンビア大学 #アイビーリーグ - YouTube",
+    "category": "intern",
+    "categoryName": "インターン対策",
+    "date": "2026/10/26",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yTVh5TmRZQWExREQwTHB3U25Qc1puZXA3dURXR0NHV0t2RGhmZU9NRktBNHRqTi1HOWtrckdmM3lWMlFraDl5SkdqRDVGMlBTOExNY1NB?oc=5",
+    "rank": 0,
+    "source": "youtube"
+  },
+  {
+    "title": "【13万人調査】「結婚式に参列する前に知りたかったこと7選」聞いてみた - YouTube",
+    "category": "intern",
+    "categoryName": "インターン対策",
+    "date": "2026/12/02",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95cC1UelZwVWNCNWpqb3JFNWtrTkZjX0ZLX185QTRfZ2pFb2x0eDNtTUhWQzdGaUpfOEtPNVBxVmwtYWIzVTBzbDNiQ1pJU29RUFdYWXdB?oc=5",
+    "rank": 1,
+    "source": "youtube"
   },
   {
     "title": "【受講生実績】PC苦手な私でもできた！AI副業の始め方【AIコンサル育成講座】 - YouTube",
@@ -329,7 +347,7 @@
     "categoryName": "インターン対策",
     "date": "2025/12/24",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wNG5FemU4WnRkbF94d1MtekNzdXVJVC1vZ1VnRGk1VkJENE5CZk1MRFJqbXJsclEzQnM1NUpyVEU1REpjWFQtQVVPWXRuX3pkeHRfUHZn?oc=5",
-    "rank": 0,
+    "rank": 2,
     "source": "youtube"
   },
   {
@@ -338,7 +356,7 @@
     "categoryName": "インターン対策",
     "date": "2026/11/19",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95REhsajNjamdwMDlaa3JJdm5OWlZIcmR6b2gtT0RRZnNLNE1tQWFOaXBmREYwNWlfUUIySTUyeDY4Q3RoYVVqRGRlNEhqSEJxSnpVcWVB?oc=5",
-    "rank": 1,
+    "rank": 3,
     "source": "youtube"
   },
   {
@@ -347,7 +365,16 @@
     "categoryName": "インターン対策",
     "date": "2026/10/02",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54bXZOLVhkNTUtSjdSNmx3VnJOVkxIczJwYVA5LTNHd194MUJlLVRtcmhiZGIzQ3Z4NXJPaFNtT3lYXzVEblFCSk5EUEp5bktrcG95UkNn?oc=5",
-    "rank": 2,
+    "rank": 4,
+    "source": "youtube"
+  },
+  {
+    "title": "秋冬インターンに落ちたら本選考は不利？ #Shorts #就活 #インターン #ずんだもん - YouTube",
+    "category": "intern",
+    "categoryName": "インターン対策",
+    "date": "2026/12/13",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMblJoeXc5XzczZks4aVF2bVpOZ2VKUXRoMThtSHBiX2hVcm9mSWliNlhuUUstTDA0T256cERUc3NkVVNQTzF3OXRMbnh3aldLVkRtQg?oc=5",
+    "rank": 5,
     "source": "youtube"
   },
   {
@@ -378,21 +405,12 @@
     "source": "youtube"
   },
   {
-    "title": "#41 派手な実績は不要!?面接官が本当に評価しているガクチカ - YouTube",
-    "category": "interview",
-    "categoryName": "面接対策",
-    "date": "2026/12/02",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cF9CQnNVTmdrZi1CWS1UaUdwSXI4Mkd6Z0RYOTBXb0dxOXVjVkFIX2xhNGxtSDBwUTRYa2dTWnVodVY1bWpCQjcwUHAxeXJQOHNXeGln?oc=5",
-    "rank": 2,
-    "source": "youtube"
-  },
-  {
     "title": "#40 「うちに合う！」と思われる学生、思われない学生の違い - YouTube",
     "category": "interview",
     "categoryName": "面接対策",
     "date": "2026/11/18",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fY2diX0JScTRUQktjTGJIQjNjOHpXbF80eDJEdjFud2k3NDd0ZGs2amozbnd5MFVGSEFPUE5tZTk1SFRlRm15SlZtazhsVGNNdUJPMjFn?oc=5",
-    "rank": 3,
+    "rank": 2,
     "source": "youtube"
   },
   {
@@ -401,15 +419,24 @@
     "categoryName": "面接対策",
     "date": "2026/03/30",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZXpHbTFQZnE0a2JQbVFTOXIxYjJKbHFaa2pjVE5BNUF3UVlzZmY3a1VzUWdYR3ZsbHlzTTBtb2RwR2Y1WGZuVFVTazg0MzlzMHVJTElB?oc=5",
+    "rank": 3,
+    "source": "youtube"
+  },
+  {
+    "title": "【ナガセノアタマノナカラジオ】おじさんのおもちゃ、生成AI🤖 遊びが仕事になった話 - YouTube",
+    "category": "interview",
+    "categoryName": "面接対策",
+    "date": "2026/11/28",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zOEgyNEFhbm15UmM3TjYzb2lDY1EwV3VXM25zOXFuWUZkUkZVbFZXYml1NWZoSmE5cDdmUURzOEtCTkJPLVlGOG9oR2RJRUthajh2c2pR?oc=5",
     "rank": 4,
     "source": "youtube"
   },
   {
-    "title": "【27卒・28卒】就活面接で「入社後にしたいことは？」で絶対言ってはいけないNG回答と100点の答え方 - YouTube",
+    "title": "【衝撃】Claude Design × gpt image 2で外注で100万レベルのWebサイトを作成する様子を日本一わかりやすく実演解説します!【AI活用】 - YouTube",
     "category": "interview",
     "categoryName": "面接対策",
-    "date": "2026/06/03",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNjVHV2JIQTRJTGhuTndwMWo2NmRYUG5Zcm5SalhQbkFNX0hfVG1raFZRTjVlbXBVYm9BZTNRQVU2TzJZM0QyZU5OcW1nZVJQNktfSEpB?oc=5",
+    "date": "2026/07/25",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxZWQ5VndNQ1JIQ08wckE5ckw4eFBQUzh6R0VmRDVlRWg0Q1hvYmh0ek1FRUk0TXlycEtwSzVBSGVHZElZSXl5a1FMZnphVjk1QS1OXzJ3?oc=5",
     "rank": 5,
     "source": "youtube"
   },
@@ -459,11 +486,11 @@
     "source": "youtube"
   },
   {
-    "title": "【ワークショップ】今日から仕事が1時間早く終わる！生成AI実務活用ワークショップAI実務活用ワークショップ - YouTube",
+    "title": "【会社紹介】文系・未経験歓迎！創業50期のIT企業を社長自ら案内します - YouTube",
     "category": "research",
     "categoryName": "企業研究",
-    "date": "2026/05/30",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NVklkTDFlQVY4c1VNT2NFS0RIeE8zdG4tZk5OekZ4by1jUWREZElNV2VuQlVuUUFmYWtCeDBSQVJLTVgxUVFUYXRwdTdVWkEtMkJodmV3?oc=5",
+    "date": "2026/05/14",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3QnhtSUFxZTNCVFJ5U2hVeGl3Wjc2UF93N2hNdkZVX19jV0tGNFVITGYwbFkxazE3NUFpSThfbWRPSjlIcGo5dWVwcWY2NXlFNUs2bnJR?oc=5",
     "rank": 5,
     "source": "youtube"
   },
@@ -540,30 +567,12 @@
     "source": "youtube"
   },
   {
-    "title": "【27卒・28卒】就活面接で「入社後にしたいことは？」で絶対言ってはいけないNG回答と100点の答え方 - YouTube",
-    "category": "prompt",
-    "categoryName": "有用AIプロンプト",
-    "date": "2026/06/03",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNjVHV2JIQTRJTGhuTndwMWo2NmRYUG5Zcm5SalhQbkFNX0hfVG1raFZRTjVlbXBVYm9BZTNRQVU2TzJZM0QyZU5OcW1nZVJQNktfSEpB?oc=5",
-    "rank": 1,
-    "source": "youtube"
-  },
-  {
     "title": "【ワークショップ】今日から仕事が1時間早く終わる！生成AI実務活用ワークショップAI実務活用ワークショップ - YouTube",
     "category": "prompt",
     "categoryName": "有用AIプロンプト",
     "date": "2026/05/30",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NVklkTDFlQVY4c1VNT2NFS0RIeE8zdG4tZk5OekZ4by1jUWREZElNV2VuQlVuUUFmYWtCeDBSQVJLTVgxUVFUYXRwdTdVWkEtMkJodmV3?oc=5",
-    "rank": 2,
-    "source": "youtube"
-  },
-  {
-    "title": "「AIにアイデアを出させる」はもう古い？│アイデアは「考えるな、分解して聞け」仕事で使える再現性100%の設計図 - YouTube",
-    "category": "prompt",
-    "categoryName": "有用AIプロンプト",
-    "date": "2026/02/09",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JTkt0bElsZkR5emhiS05DMzg3OC1CWE42dzJMdWtLeGwxWVluYnFsTWFON3pqMHkwZnJFWlZ3aVE4dlE3Mm55QmFjQXBMOUZ5bmN6Snpn?oc=5",
-    "rank": 3,
+    "rank": 1,
     "source": "youtube"
   },
   {
@@ -572,29 +581,35 @@
     "categoryName": "有用AIプロンプト",
     "date": "2026/05/30",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DYnJTaDg5UWhBUnlUUE1OYlpjWEZ4ZGlzd05SSHU5NGVJWXhidkZWUTdjZ3JvbWdqLW91ck50S3dMbW9zLWFKaDVSaDJHejZvdkRFemx3?oc=5",
+    "rank": 2,
+    "source": "youtube"
+  },
+  {
+    "title": "良い支援も外からは見えない - YouTube",
+    "category": "prompt",
+    "categoryName": "有用AIプロンプト",
+    "date": "2026/12/13",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IdnNZQ19OeGt1NzY3YTFxckxjTEZTcUlob3FFU0Y0RFVoOVZacTl1cDFXdk9oU2pjVFNtU0JweHhPYmxNUGxoU25tMjFPR1gyWDNDQQ?oc=5",
+    "rank": 3,
+    "source": "youtube"
+  },
+  {
+    "title": "「AIにアイデアを出させる」はもう古い？│アイデアは「考えるな、分解して聞け」仕事で使える再現性100%の設計図 - YouTube",
+    "category": "prompt",
+    "categoryName": "有用AIプロンプト",
+    "date": "2026/02/09",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JTkt0bElsZkR5emhiS05DMzg3OC1CWE42dzJMdWtLeGwxWVluYnFsTWFON3pqMHkwZnJFWlZ3aVE4dlE3Mm55QmFjQXBMOUZ5bmN6Snpn?oc=5",
     "rank": 4,
     "source": "youtube"
   },
   {
-    "title": "【2026年最新版】就労継続支援A型とB型の違いをプロが解説します - YouTube",
+    "title": "生成AIの「いろはのろ」｜キャリコン向け入門編：情報漏洩を防ぐ - YouTube",
     "category": "prompt",
     "categoryName": "有用AIプロンプト",
-    "date": "2026/07/29",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZMGVsTU5aNFkzYy1Scm9NdVlMYnM0dGZEUjQtZUhzR1d1WXE2SU96NmpzSkhmWlVNM01nVlU1bmh2cFJWcVBORGVycEJhZjRBelFaQmdB?oc=5",
+    "date": "2026/07/19",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjNHJOSXVrVkdjanFtTWdnV1FqZ1R0anQ5UmlOTFJjV0VBY21UY1k4bG9KS2NqajVFdVRfWVBNcGNnVVRPWlNHRjkxZlI4N3FGQWppa1Rn?oc=5",
     "rank": 5,
     "source": "youtube"
-  },
-  {
-    "title": "Nintendo Switch 2『The Duskbloods』2027年3月18日（木）発売決定 特別デザインのNintendo Switch 2 本体とamiiboの発売も決定〈フロム・ソフトウェア〉 - KADOKAWAグループ ポータルサイト",
-    "category": "company",
-    "categoryName": "任天堂 IR",
-    "date": "2026/12/11",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vR042R0FCbERhTUhtaEZyeXA2RkhjTWRqNHJETnlrRTBqVllxSlFBVndYOVloVVZ0d2lOUDF5ejFoYVMxN0dGSDhuUEpTTnYxUDhXTDBNSzB6a1AzcDR3TWdtSDgySmd3Wmp2RFU2RnF1XzBoTUFVMw?oc=5",
-    "rank": 0,
-    "source": "ir",
-    "companyName": "任天堂",
-    "code": "7974",
-    "stockPrice": "---"
   },
   {
     "title": "【任天堂】なぜ売上が落ちても利益が跳ね上がるのか？中間決算に見る「儲かる構造」、元機関投資家が解説（LIMO） - Yahoo!ニュース",
@@ -602,19 +617,19 @@
     "categoryName": "任天堂 IR",
     "date": "2026/12/01",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tTkhsVTkyRl9iSDVqVWtLT2h6QkZSZk1jMS1aeFBUOXZGX1BDTGk1Vk5FNnU5QnlYNjJxaFFoc3daSHlfRjlLa29VRmtTVFNmeHhqckJRMVphVTFtdVZIRFZ4SmJ5bmllbHFoN1l4SjFYdk92WGM1elAzSEF2Zmc?oc=5",
-    "rank": 1,
+    "rank": 0,
     "source": "ir",
     "companyName": "任天堂",
     "code": "7974",
     "stockPrice": "---"
   },
   {
-    "title": "「Nintendo Music 2026 〜今年の振り返り〜」を公開中。『Nintendo Music』で2026年に配信したゲームソフトをまとめてご紹介。 - Nintendo",
+    "title": "Nintendo Switch 2『The Duskbloods』2027年3月18日（木）発売決定 特別デザインのNintendo Switch 2 本体とamiiboの発売も決定〈フロム・ソフトウェア〉 - KADOKAWAグループ ポータルサイト",
     "category": "company",
     "categoryName": "任天堂 IR",
-    "date": "2026/12/08",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXgza0FPeFJ6WE80c0hPakpyQVhjZllHMHR6bWt0N2E3WENGbE9PalNrM3B1M2JjWHJDR29rTUpmdWZySDRoakZFSHI3X0xxaDBIeWRUamNUR01udG9IdktfUm9fZ2ZoM0pIVUNScVpiM3B3MHhPSGtQM3JkTXIxMVNkRGEwQQ?oc=5",
-    "rank": 2,
+    "date": "2026/12/11",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vR042R0FCbERhTUhtaEZyeXA2RkhjTWRqNHJETnlrRTBqVllxSlFBVndYOVloVVZ0d2lOUDF5ejFoYVMxN0dGSDhuUEpTTnYxUDhXTDBNSzB6a1AzcDR3TWdtSDgySmd3Wmp2RFU2RnF1XzBoTUFVMw?oc=5",
+    "rank": 1,
     "source": "ir",
     "companyName": "任天堂",
     "code": "7974",
@@ -626,6 +641,18 @@
     "categoryName": "任天堂 IR",
     "date": "2026/08/06",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01Q3RiLTdfWWtvdTdkSXV2Wmt4bEZ6Z2xTSUozX0hYcFotVjBqYjNCeUNnbWJjYnhUZVZGYXMwT3U3UzN1Wk5Jdm9fSks0ZU5SR01oUF84STNWZzZRcWgxRlR4R2lTUDQxYzgzYw?oc=5",
+    "rank": 2,
+    "source": "ir",
+    "companyName": "任天堂",
+    "code": "7974",
+    "stockPrice": "---"
+  },
+  {
+    "title": "「Nintendo Music 2026 〜今年の振り返り〜」を公開中。『Nintendo Music』で2026年に配信したゲームソフトをまとめてご紹介。 - Nintendo",
+    "category": "company",
+    "categoryName": "任天堂 IR",
+    "date": "2026/12/08",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXgza0FPeFJ6WE80c0hPakpyQVhjZllHMHR6bWt0N2E3WENGbE9PalNrM3B1M2JjWHJDR29rTUpmdWZySDRoakZFSHI3X0xxaDBIeWRUamNUR01udG9IdktfUm9fZ2ZoM0pIVUNScVpiM3B3MHhPSGtQM3JkTXIxMVNkRGEwQQ?oc=5",
     "rank": 3,
     "source": "ir",
     "companyName": "任天堂",
@@ -681,7 +708,7 @@
     "stockPrice": "---"
   },
   {
-    "title": "2027年3月期 第2四半期決算説明会 | コーポレート | グローバルニュースルーム - トヨタ自動車株式会社 公式企業サイト",
+    "title": "2027年3月期 第2四半期決算説明会 | コーポレート | グローバルニュースルーム | トヨタ自動車株式会社 公式企業サイト - トヨタ自動車",
     "category": "company",
     "categoryName": "トヨタ自動車 IR",
     "date": "2026/11/05",
@@ -705,11 +732,11 @@
     "stockPrice": "---"
   },
   {
-    "title": "【2027年3月期第2四半期決算】3年ぶり増益 事業構造改革へ加速 - トヨタイムズ",
+    "title": "トヨタの中間決算、3年ぶり営業増益 3月期の利益見通しは上方修正 - 朝日新聞",
     "category": "company",
     "categoryName": "トヨタ自動車 IR",
     "date": "2026/11/05",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xbHF6Y0djaGlNX0lXZWp4TmM1bXlVR0UzSy1JV0xPbmJ0cWRaUFA0S3lkaWJjQTEtXzVhYXNMZXUzdDhmTzFOaFdEYWxmX2ZMaW83cWVtYUxxT3AxSnJYS2h2a2h0VnZaSU5Ib2VEQlplV1Jp?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nNHlrUmlsVFhpTHBnUjg0eFVNQ2R2bGlJLVA5bmdTN0hxOGw2OGV1dzRpZm8xR0g1Mk9vdWIzZkk3U2FWaFk3LVBRMlR4WkwtN3lSQWh6Y2ZZSDRzWUJVaXM4S2dkV2c?oc=5",
     "rank": 2,
     "source": "ir",
     "companyName": "トヨタ自動車",
@@ -717,11 +744,11 @@
     "stockPrice": "---"
   },
   {
-    "title": "トヨタの中間決算、3年ぶり営業増益 3月期の利益見通しは上方修正 - 朝日新聞",
+    "title": "【2027年3月期第2四半期決算】3年ぶり増益 事業構造改革へ加速 - トヨタイムズ",
     "category": "company",
     "categoryName": "トヨタ自動車 IR",
     "date": "2026/11/05",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nNHlrUmlsVFhpTHBnUjg0eFVNQ2R2bGlJLVA5bmdTN0hxOGw2OGV1dzRpZm8xR0g1Mk9vdWIzZkk3U2FWaFk3LVBRMlR4WkwtN3lSQWh6Y2ZZSDRzWUJVaXM4S2dkV2c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xbHF6Y0djaGlNX0lXZWp4TmM1bXlVR0UzSy1JV0xPbmJ0cWRaUFA0S3lkaWJjQTEtXzVhYXNMZXUzdDhmTzFOaFdEYWxmX2ZMaW83cWVtYUxxT3AxSnJYS2h2a2h0VnZaSU5Ib2VEQlplV1Jp?oc=5",
     "rank": 3,
     "source": "ir",
     "companyName": "トヨタ自動車",
